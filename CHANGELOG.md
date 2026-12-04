@@ -27,3 +27,8 @@ All notable changes to this plugin collection are documented here.
 - ClashVergeTrafficPlugin: discover Clash Verge 2.5.4 `verge-mihomo-production-<hash>` pipes when the legacy pipe is unavailable; fall back to TCP only when the controller is listening.
 - ClashVergeTrafficPlugin: yellow/red speed badges above 512 KB/s and 1 MB/s.
 - CursorUsagePlugin: show total tokens used in the current billing cycle on hover and in plugin options.
+
+## v1.0.5 - 2026-12-04
+
+- TransparentTaskbarPlugin: replace 500ms polling with event-driven `SetWinEventHook` window-state monitoring and single-pass maximized-window tracking to eliminate maximize/restore transparency lag.
+- TransparentTaskbarPlugin (`TaskbarAccentHook.dll`): add direct fast-path sync apply and shared sequence-number change detection to remove redundant Explorer hook work.

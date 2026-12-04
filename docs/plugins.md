@@ -60,7 +60,7 @@ plugins/T1MouseBatteryPlugin/T1MouseBatteryPlugin.dll
 
 ### TransparentTaskbarPlugin
 
-为 Windows 任务栏提供透明效果。该插件需要同级 INI 文件和辅助 DLL。
+为 Windows 任务栏提供透明效果，并支持窗口最大化时低延迟动态恢复默认样式。该插件需要同级 INI 文件和辅助 DLL。
 
 所需文件：
 

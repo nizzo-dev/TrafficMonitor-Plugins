@@ -4,7 +4,7 @@
 
 ## 功能说明
 
-插件通过 `TransparentTaskbarPlugin.ini` 保存运行设置，并依赖 `TaskbarAccentHook.dll` 提供任务栏外观处理。因此三个文件都必须保留在发布包指定的位置。
+插件通过 `TransparentTaskbarPlugin.ini` 保存运行设置，并依赖 `TaskbarAccentHook.dll` 提供任务栏外观处理。支持按显示器独立控制，并在窗口最大化/取消最大化时通过事件驱动低延迟切换任务栏样式。因此三个文件都必须保留在发布包指定的位置。
 
 ## 安装
 
