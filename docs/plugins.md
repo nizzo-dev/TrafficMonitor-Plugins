@@ -6,7 +6,7 @@
 
 ### ClashVergeTrafficPlugin
 
-显示 Clash Verge 当前订阅用量，以及排除 `DIRECT`、`REJECT` 后仅经过代理节点的实时上传、下载速率。优先读取配置中的命名管道；Clash Verge 2.5.4 服务模式管道名变化时，会发现当前的 `verge-mihomo-production` 管道，无需开启 TCP 外部控制器。
+显示 Clash Verge 当前订阅用量，以及排除 `DIRECT`、`REJECT` 后仅经过代理节点的实时上传、下载速率。优先读取配置中的命名管道；Clash Verge 2.5.4 服务模式管道名变化时，会发现当前的 `verge-mihomo-production` 管道，无需开启 TCP 外部控制器。已兼容旧版 TrafficMonitor GDI 自绘、官方版 `config.ini` 自定义显示文本与高 DPI 百分比宽度自适应。
 
 所需文件：
 

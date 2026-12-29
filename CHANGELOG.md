@@ -32,3 +32,10 @@ All notable changes to this plugin collection are documented here.
 
 - TransparentTaskbarPlugin: replace 500ms polling with event-driven `SetWinEventHook` window-state monitoring and single-pass maximized-window tracking to eliminate maximize/restore transparency lag.
 - TransparentTaskbarPlugin (`TaskbarAccentHook.dll`): add direct fast-path sync apply and shared sequence-number change detection to remove redundant Explorer hook work.
+
+## v1.0.6 - 2026-12-29
+
+- ClashVergeTrafficPlugin (v1.4.6): add legacy GDI `DrawItem()` fallback for TrafficMonitor builds older than plugin API v8.
+- ClashVergeTrafficPlugin: fix cross-machine VPN rate reading (support `"connections":null`, strict top-level YAML/JSON parsing, IPv6 loopback fallback, portable Clash Verge directories, `ERROR_PIPE_BUSY` retry, flexible HTTP response parsing, candidate/empty secret fallback, and VPN error diagnostics in tooltip).
+- ClashVergeTrafficPlugin: read custom label text from TrafficMonitor's `config.ini` (`[plugin_display_str_taskbar_window]` / `[plugin_display_str_main_window]`) so display-text customization works on official TrafficMonitor builds without `EI_LABEL_TEXT`, with `EI_LABEL_TEXT` priority and per-item cleanup.
+- ClashVergeTrafficPlugin: measure percentage and label widths from the active font/DPI instead of a hardcoded `48` px value so the usage percentage is no longer truncated as `68...` on high-DPI displays.

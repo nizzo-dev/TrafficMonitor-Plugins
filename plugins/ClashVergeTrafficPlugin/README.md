@@ -11,6 +11,13 @@
 
 速率超过 512 KB/s 时数值显示黄色提示徽章，超过 1 MB/s 时显示红色提示徽章。
 
+## 兼容性与修复（v1.4.6）
+
+- 补齐 GDI `DrawItem()` 回退绘制，兼容插件 API < 8 的旧版 TrafficMonitor。
+- 支持从 TrafficMonitor 的 `config.ini` 自动读取并热加载自定义显示文本（官方版无需 `EI_LABEL_TEXT` 也能在“显示文本设置”中修改）。
+- 订阅用量百分比宽度改为按当前字体/DPI 实测预留，避免高 DPI 或大字体下被截断为 `68...`。
+- 修复跨电脑读取 VPN 速率的兼容性问题（支持 `"connections":null`、顶层 YAML/JSON 严格解析、IPv6 `[::1]` 回环、便携版目录识别、`ERROR_PIPE_BUSY` 重试与备选/空密钥回退），并在鼠标悬停提示中显示具体失败原因。
+
 ## 安装
 
 下载对应 ZIP 并解压到 TrafficMonitor 安装目录，确认以下文件位于 `plugins` 目录：
